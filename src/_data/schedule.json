@@ -55,7 +55,7 @@
           { "start": "14:00", "end": "14:30", "title": "Galactic wind simulations", "speaker": "ChongChong He" },
           { "start": "14:30", "end": "15:00", "title": "Simulations of chemistry in the Milky Way wind", "speaker": "Andrea Afruni" },
           { "start": "15:00", "end": "15:30", "title": "Coffee break", "break": true },
-          { "start": "15:30", "end": "16:00", "title": "Dynamos (title TBD)", "speaker": "Neco Kriel" }
+          { "start": "15:30", "end": "16:00", "title": "Compressible flows break the curvature-amplitude coupling produced by Gaussian random fields", "speaker": "Neco Kriel" }
         ]
       },
       {
