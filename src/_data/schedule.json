@@ -1,0 +1,182 @@
+[
+  {
+    "day": "Monday",
+    "date": "18 January",
+    "slug": "monday",
+    "sessions": [
+      {
+        "title": "Quokka physics modules tutorial",
+        "type": "tutorial",
+        "items": [
+          { "start": "9:00", "end": "9:15", "title": "Welcome and orientation", "speaker": "Mark Krumholz" },
+          { "start": "9:15", "end": "10:00", "title": "An overview of Quokka", "speaker": "Ben Wibking" },
+          { "start": "10:00", "end": "10:45", "title": "MHD", "speaker": "Neco Kriel" },
+          { "start": "10:45", "end": "11:15", "title": "Coffee break", "break": true },
+          { "start": "11:15", "end": "12:00", "title": "Radiation", "speaker": "ChongChong He" },
+          { "start": "12:00", "end": "13:30", "title": "Lunch break", "break": true },
+          { "start": "13:30", "end": "14:15", "title": "Photochemistry", "speaker": "James Watt and Anish Sarkar" },
+          { "start": "14:15", "end": "15:00", "title": "Dust transport", "speaker": "Mengxuan Chen" },
+          { "start": "15:00", "end": "15:30", "title": "Coffee break", "break": true },
+          { "start": "15:30", "end": "16:15", "title": "Particles", "speaker": "ChongChong He" }
+        ]
+      },
+      {
+        "title": "Discussion I",
+        "type": "discussion",
+        "items": [
+          { "start": "16:15", "end": "17:00", "title": "What do we want to accomplish in code sprints this week?" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Tuesday",
+    "date": "19 January",
+    "slug": "tuesday",
+    "sessions": [
+      {
+        "title": "Quokka physics modules in development",
+        "type": "tutorial",
+        "items": [
+          { "start": "9:00", "end": "9:30", "title": "Cosmology", "speaker": "Michele Fulghieri" },
+          { "start": "9:30", "end": "10:00", "title": "Thermal conduction", "speaker": "Aditi Vijayan" },
+          { "start": "10:00", "end": "10:30", "title": "Metal feedback", "speaker": "Chuhan Zhang" },
+          { "start": "10:30", "end": "11:00", "title": "Coffee break", "break": true }
+        ]
+      },
+      {
+        "title": "Science talks",
+        "type": "talks",
+        "items": [
+          { "start": "11:00", "end": "11:30", "title": "Population III simulations", "speaker": "Piyush Sharda" },
+          { "start": "11:30", "end": "12:00", "title": "Star formation simulations (title TBD)", "speaker": "Pak Shing Li" },
+          { "start": "12:00", "end": "13:30", "title": "Lunch break", "break": true },
+          { "start": "13:30", "end": "14:00", "title": "SDSS-V simulations with Quokka", "speaker": "Ben Wibking" },
+          { "start": "14:00", "end": "14:30", "title": "Galactic wind simulations", "speaker": "ChongChong He" },
+          { "start": "14:30", "end": "15:00", "title": "Simulations of chemistry in the Milky Way wind", "speaker": "Andrea Afruni" },
+          { "start": "15:00", "end": "15:30", "title": "Coffee break", "break": true },
+          { "start": "15:30", "end": "16:00", "title": "Dynamos (title TBD)", "speaker": "Neco Kriel" }
+        ]
+      },
+      {
+        "title": "Discussion II",
+        "type": "discussion",
+        "items": [
+          { "start": "16:00", "end": "17:00", "title": "Future plans: what physics modules do we need?" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Wednesday",
+    "date": "20 January",
+    "slug": "wednesday",
+    "sessions": [
+      {
+        "title": "Visualization and post-processing tools",
+        "type": "tutorial",
+        "items": [
+          { "start": "9:00", "end": "9:45", "title": "Kangaroo, yt, Mera.jl", "speaker": "Ben Wibking and ChongChong He" },
+          { "start": "9:45", "end": "10:30", "title": "CRIPTIC and cosmic rays", "speaker": "Aditi Vijayan" },
+          { "start": "10:30", "end": "11:00", "title": "Coffee break", "break": true }
+        ]
+      },
+      {
+        "title": "Code sprint I",
+        "type": "sprint",
+        "items": [
+          { "start": "11:00", "end": "12:30", "title": "Code sprint on collaborative projects" }
+        ]
+      },
+      {
+        "title": "Photo",
+        "type": "social",
+        "items": [
+          { "start": "12:30", "end": "12:40", "title": "Collaboration photo" }
+        ]
+      },
+      {
+        "title": "Free afternoon",
+        "type": "social",
+        "items": [
+          { "start": "12:40", "end": "17:00", "title": "Free time" }
+        ]
+      },
+      {
+        "title": "Workshop dinner",
+        "type": "social",
+        "items": [
+          { "start": "Evening", "title": "Workshop dinner" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Thursday",
+    "date": "21 January",
+    "slug": "thursday",
+    "sessions": [
+      {
+        "title": "Code sprint I, continued",
+        "type": "sprint",
+        "items": [
+          { "start": "9:00", "end": "10:30", "title": "Code sprint on collaborative projects" },
+          { "start": "10:30", "end": "11:00", "title": "Coffee break", "break": true }
+        ]
+      },
+      {
+        "title": "Discussion III",
+        "type": "discussion",
+        "items": [
+          { "start": "11:00", "end": "12:00", "title": "PR reviews, bug reporting, maintainer policy, and agents" },
+          { "start": "12:00", "end": "13:30", "title": "Lunch break", "break": true }
+        ]
+      },
+      {
+        "title": "Discussion IV",
+        "type": "discussion",
+        "items": [
+          { "start": "13:30", "end": "14:30", "title": "What do we want to do in the second code sprint?" }
+        ]
+      },
+      {
+        "title": "Code sprint II",
+        "type": "sprint",
+        "items": [
+          { "start": "14:30", "end": "17:00", "title": "Code sprint on collaborative projects" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Friday",
+    "date": "22 January",
+    "slug": "friday",
+    "sessions": [
+      {
+        "title": "Discussion V",
+        "type": "discussion",
+        "items": [
+          { "start": "9:00", "end": "10:00", "title": "Governance: how should the Quokka collaboration make decisions?" }
+        ]
+      },
+      {
+        "title": "Code sprint II, continued",
+        "type": "sprint",
+        "items": [
+          { "start": "10:00", "end": "12:00", "title": "Code sprint on collaborative projects" },
+          { "start": "12:00", "end": "13:30", "title": "Lunch break", "break": true },
+          { "start": "13:30", "end": "15:30", "title": "Code sprint on collaborative projects" },
+          { "start": "15:30", "end": "16:00", "title": "Coffee break", "break": true }
+        ]
+      },
+      {
+        "title": "Discussion VI",
+        "type": "discussion",
+        "items": [
+          { "start": "16:00", "end": "17:00", "title": "Wrap up: where do we go from here?" }
+        ]
+      }
+    ]
+  }
+]

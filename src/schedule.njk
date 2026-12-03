@@ -1,0 +1,46 @@
+---
+layout: base.njk
+title: Schedule | QuokkaFest 2027
+description: The schedule for QuokkaFest 2027, January 18-22, 2027, at the Australian National University in Canberra.
+permalink: /schedule/
+---
+
+<section class="section schedule-intro" aria-labelledby="schedule-title">
+  <div class="section-heading">
+    <p class="eyebrow">Program / January 18-22, 2027</p>
+    <h1 id="schedule-title">Schedule</h1>
+    <p>Tutorials on Quokka's physics modules, science talks, open discussions, and two collaborative code sprints. All times are local Canberra time (AEDT). The schedule is provisional and may change.</p>
+  </div>
+  <nav class="day-nav" aria-label="Jump to day">
+    {%- for day in schedule %}
+    <a href="#{{ day.slug }}"><strong>{{ day.day }}</strong><span>{{ day.date }}</span></a>
+    {%- endfor %}
+  </nav>
+</section>
+
+<section class="schedule" aria-label="Daily schedule">
+  {%- for day in schedule %}
+  <article class="schedule-day" id="{{ day.slug }}" aria-labelledby="{{ day.slug }}-title">
+    <header class="schedule-day-header">
+      <h2 id="{{ day.slug }}-title">{{ day.day }}</h2>
+      <p>{{ day.date }} 2027</p>
+    </header>
+    {%- for session in day.sessions %}
+    <section class="schedule-session session-{{ session.type }}">
+      <h3>{{ session.title }}</h3>
+      <ol class="schedule-items">
+        {%- for item in session.items %}
+        <li class="schedule-item{% if item.break %} is-break{% endif %}">
+          <span class="schedule-time">{{ item.start }}{% if item.end %}&ndash;{{ item.end }}{% endif %}</span>
+          <span class="schedule-what">
+            <span class="schedule-title">{{ item.title }}</span>
+            {%- if item.speaker %}<span class="schedule-speaker">{{ item.speaker }}</span>{% endif %}
+          </span>
+        </li>
+        {%- endfor %}
+      </ol>
+    </section>
+    {%- endfor %}
+  </article>
+  {%- endfor %}
+</section>
