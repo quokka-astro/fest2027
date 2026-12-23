@@ -52,7 +52,7 @@
           { "start": "11:30", "end": "12:00", "title": "Star formation simulations (title TBD)", "speaker": "Pak Shing Li" },
           { "start": "12:00", "end": "13:30", "title": "Lunch break", "break": true },
           { "start": "13:30", "end": "14:00", "title": "QUANDONG: Simulating the Multiphase Milky Way Wind", "speaker": "Ben Wibking" },
-          { "start": "14:00", "end": "14:30", "title": "Galactic wind simulations", "speaker": "ChongChong He" },
+          { "start": "14:00", "end": "14:30", "title": "The emergence of neutral galactic outflows at parsec-scale resolution", "speaker": "ChongChong He" },
           { "start": "14:30", "end": "15:00", "title": "Simulations of chemistry in the Milky Way wind", "speaker": "Andrea Afruni" },
           { "start": "15:00", "end": "15:30", "title": "Coffee break", "break": true },
           { "start": "15:30", "end": "16:00", "title": "Compressible flows break the curvature-amplitude coupling produced by Gaussian random fields", "speaker": "Neco Kriel" }
