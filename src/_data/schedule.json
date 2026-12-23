@@ -13,8 +13,9 @@
           { "start": "10:00", "end": "10:45", "title": "MHD", "speaker": "Neco Kriel" },
           { "start": "10:45", "end": "11:15", "title": "Coffee break", "break": true },
           { "start": "11:15", "end": "12:00", "title": "Radiation", "speaker": "ChongChong He" },
-          { "start": "12:00", "end": "13:30", "title": "Lunch break", "break": true },
-          { "start": "13:30", "end": "14:15", "title": "Photochemistry", "speaker": "James Watt and Anish Sarkar" },
+          { "start": "12:00", "end": "13:15", "title": "Lunch break", "break": true },
+          { "start": "13:15", "end": "13:45", "title": "Chemistry", "speaker": "Anish Sarkar" },
+          { "start": "13:45", "end": "14:15", "title": "Photochemistry", "speaker": "James Watt" },
           { "start": "14:15", "end": "15:00", "title": "Dust transport", "speaker": "Mengxuan Chen" },
           { "start": "15:00", "end": "15:30", "title": "Coffee break", "break": true },
           { "start": "15:30", "end": "16:15", "title": "Particles", "speaker": "ChongChong He" }
