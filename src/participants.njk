@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Participants | QuokkaFest 2027
+description: Registered participants for QuokkaFest 2027, January 18-22, 2027, at the Australian National University in Canberra.
+permalink: /participants/
+---
+
+<section class="section participants" aria-labelledby="participants-title">
+  <p class="eyebrow">Community / January 18-22, 2027</p>
+  <h1 id="participants-title">Participants</h1>
+  <ul class="participant-list">
+    {%- for person in participants %}
+    <li><strong>{{ person.name }}</strong><span>{{ person.affiliation }}</span></li>
+    {%- endfor %}
+  </ul>
+</section>

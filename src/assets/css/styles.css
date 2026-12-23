@@ -605,3 +605,39 @@ h3 {
     gap: 0.1rem;
   }
 }
+
+/* Participants page */
+.participants h1 {
+  max-width: none;
+  font-size: 3.6rem;
+}
+
+.participant-list {
+  max-width: 980px;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.participant-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.participant-list span {
+  color: var(--ink-soft);
+}
+
+@media (max-width: 720px) {
+  .participants h1 {
+    font-size: 2.6rem;
+  }
+
+  .participant-list li {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+  }
+}
