@@ -49,7 +49,7 @@
         "type": "talks",
         "items": [
           { "start": "11:00", "end": "11:30", "title": "Population III simulations", "speaker": "Piyush Sharda" },
-          { "start": "11:30", "end": "12:00", "title": "Star formation simulations (title TBD)", "speaker": "Pak Shing Li" },
+          { "start": "11:30", "end": "12:00", "title": "A New Star-Particle Module for Quokka: First Tests with Combined MHD and Radiation in a Hub-Filament Cloud", "speaker": "Pak Shing Li" },
           { "start": "12:00", "end": "13:30", "title": "Lunch break", "break": true },
           { "start": "13:30", "end": "14:00", "title": "QUANDONG: Simulating the Multiphase Milky Way Wind", "speaker": "Ben Wibking" },
           { "start": "14:00", "end": "14:30", "title": "The emergence of neutral galactic outflows at parsec-scale resolution", "speaker": "ChongChong He" },
